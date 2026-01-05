@@ -1,0 +1,13 @@
+# skip pdf, txt, docx files
+*.pdf
+*.txt
+*.docx
+__pycache__
+.DS_Store
+*.xlsx
+*.xls
+*.csv
+*.json
+*.pyc
+*.pyo
+*.pyd
